@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft World</title>
+  <link rel="stylesheet" href="minecraft.css">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <h2 class="logo">
+    <img src="axe.png" alt="logo">
+    Minecraft Hub
+  </h2>
+
+  <ul>
+    <li><a href="feature.html">Features</a></li>
+    <li><a href="world.html">World</a></li>
+    <li><a href="mobs.html">Mobs</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="Assessment 2 web.html">Homepage</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>WELCOME TO MINECRAFT</h1>
+    <p>Mine blocks, craft tools, battle mobs, and build your dream world.</p>
+
+    <!-- FIXED BUTTON -->
+    <a href="#features" class="btn">Start Exploring</a>
+  </div>
+</section>
+
+<section id="features">
+  <h2 class="section-title">Game Features</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://cdn-www.bluestacks.com/bs-images/Minecraft_Guide_MiningGuide_EN01-1.png">
+      <h3>Mining</h3>
+      <p>Collect diamonds, iron, gold and rare ores underground.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.exitlag.com/blog/wp-content/uploads/2024/12/25-Minecraft-building-ideas-to-inspire-your-next-project.webp">
+      <h3>Building</h3>
+      <p>Create houses, castles and entire cities.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/RaNer2q.png">
+      <h3>Survival</h3>
+      <p>Fight zombies, skeletons and creepers at night.</p>
+    </div>
+  </div>
+</section>
+
+<section id="world">
+  <h2 class="section-title">Minecraft World</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/39/90/cd/3990cd4bd19c2d8155cd56e847d1a431.jpg">
+      <h3>Forest</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/04/ef/a9/04efa9217670eb5786db717d79fcb16b.jpg">
+      <h3>Desert</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/de/d4/1b/ded41bd067a3a9ef0e3324b79e964f99.jpg">
+      <h3>Snow</h3>
+    </div>
+  </div>
+</section>
+
+<section id="mobs">
+  <h2 class="section-title">Minecraft Mobs</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="creeper.png">
+      <h3>Creeper</h3>
+      <p>Explodes when near players.</p>
+    </div>
+
+    <div class="card">
+      <img src="moitoi 2.png">
+      <h3>moitoi aka juancho</h3>
+      <p>batak mag emel.</p>
+    </div>
+
+    <div class="card">
+      <img src="skeleton.png">
+      <h3>Skeleton</h3>
+      <p>Uses bows to attack from far away.</p>
+    </div>
+
+    <div class="card">
+      <img src="enderman.png">
+      <h3>Enderman</h3>
+      <p>Teleports and avoids eye contact.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2 class="section-title">Epic Builds</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://i.ytimg.com/vi/a4_qLnYZuls/hq720.jpg">
+      <h3>Castle</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://www.thespike.gg/_next/image?url=https%3A%2F%2Fthespike-strapi-cms.s3.us-east-1.amazonaws.com%2Fimage11_1c9021dcf1.jpg&w=3840&q=75">
+      <h3>Village</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/84/fc/9b/84fc9b614b9dcb764d8ff947b11c6e9f.jpg">
+      <h3>Modern House</h3>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Minecraft</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3> What is Minecraft?</h3>
+      <p>Minecraft is a sandbox game where you can explore, mine resources, craft items, and build anything you imagine.</p>
+    </div>
+
+    <div class="card">
+      <h3> Open World</h3>
+      <p>The world is infinite and randomly generated with different biomes, caves, and villages.</p>
+    </div>
+
+    <div class="card">
+      <h3> Multiplayer</h3>
+      <p>Play with friends, join servers, or create your own survival world together.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Join Server</h2>
+
+  <form>
+    <input type="text" placeholder="Username">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button class="btn">Join Now</button>
+  </form>
+</section>
+
+<footer>
+  sibart pogi 2026. ty for visiting the website. see you in the next one!
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const form = document.querySelector("form");
+  const username = document.querySelector('input[type="text"]');
+  const email = document.querySelector('input[type="email"]');
+  const message = document.querySelector("textarea");
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let userValue = username.value.trim();
+    let emailValue = email.value.trim();
+    let messageValue = message.value.trim();
+
+    if(userValue === "" || emailValue === "" || messageValue === "") {
+      alert("Please fill in all fields!");
+      return;
+    }
+
+    if(!emailValue.includes("@") || !emailValue.includes(".")) {
+      alert("Please enter a valid email!");
+      return;
+    }
+
+    alert("Welcome " + userValue + "! You joined the server successfully.");
+    form.reset();
+  });
+
+});
+</script>
+
+</body>
+</html>
